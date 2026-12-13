@@ -46,6 +46,7 @@ class CvData {
     'Flutter & Dart',
     'Arduino IDE',
     'Git',
+    'Tailscale',
     'Networking Fundamentals',
     'Microsoft Word, Excel, PowerPoint & Teams',
   ];

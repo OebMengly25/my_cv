@@ -8,11 +8,11 @@ class CvData {
   static const String title = 'Telecommunications and Network Engineering';
 
   // ---- Contact ----------------------------------------------------------
-  static const String phoneDisplay = '+855 97 277 1220';
-  static const String phoneUri = 'tel:+855972771220';
+  static const String phoneDisplay = '+855 97 679 2272';
+  static const String phoneUri = 'tel:+855976792272';
 
-  static const String emailDisplay = 'oebmengly76@gmail.com';
-  static const String emailUri = 'mailto:oebmengly76@gmail.com';
+  static const String emailDisplay = 'oebmengly66@gmail.com';
+  static const String emailUri = 'mailto:oebmengly66@gmail.com';
 
   static const String githubDisplay = 'Oebmengly25';
   static const String githubUri = 'https://github.com/Oebmengly25';

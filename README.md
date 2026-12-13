@@ -8,8 +8,8 @@ The **phone**, **email** and **GitHub** entries are tappable links:
 
 | Entry  | Action |
 | ------ | ------ |
-| Phone  | `tel:+855972771220` — opens the dialer |
-| Email  | `mailto:oebmengly76@gmail.com` — opens the mail app |
+| Phone  | `tel:+855976792272` — opens the dialer |
+| Email  | `mailto:oebmengly66@gmail.com` — opens the mail app |
 | Github | `https://github.com/OebMengly25` — opens the browser |
 
 ## Run
@@ -34,8 +34,8 @@ skills or links there without touching the layout.
 
 ## Add the profile photo
 
-Drop your photo at `assets/images/profile.png` (already declared in `pubspec.yaml`).
-Until it exists, a placeholder icon is shown.
+The photo lives at `assets/images/mengly_photo.jpg` (declared in `pubspec.yaml`).
+Rename or replace that file, or update the path in `lib/cv_page.dart`.
 
 ## Tests
 

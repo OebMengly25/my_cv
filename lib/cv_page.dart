@@ -211,7 +211,7 @@ class _ProfilePhoto extends StatelessWidget {
         ),
         clipBehavior: Clip.antiAlias,
         child: Image.asset(
-          'assets/images/profile.png',
+          'assets/images/mengly_photo.jpg',
           fit: BoxFit.cover,
           // Shows a placeholder until the photo asset is added.
           errorBuilder: (_, __, ___) => Container(

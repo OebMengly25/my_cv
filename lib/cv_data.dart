@@ -8,11 +8,11 @@ class CvData {
   static const String title = 'Telecommunications and Network Engineering';
 
   // ---- Contact ----------------------------------------------------------
-  static const String phoneDisplay = '+855 97 679 2272';
-  static const String phoneUri = 'tel:+855976792272';
+  static const String phoneDisplay = '+855 97 277 1220';
+  static const String phoneUri = 'tel:+855972771220';
 
-  static const String emailDisplay = 'oebmengly66@gmail.com';
-  static const String emailUri = 'mailto:oebmengly66@gmail.com';
+  static const String emailDisplay = 'oebmengly76@gmail.com';
+  static const String emailUri = 'mailto:oebmengly76@gmail.com';
 
   static const String githubDisplay = 'Oebmengly25';
   static const String githubUri = 'https://github.com/Oebmengly25';
@@ -28,7 +28,7 @@ class CvData {
     ),
     EducationEntry(
       school: 'Australian Centre of Education',
-      detail: 'Language, IELTS 7.5',
+      detail: 'GEP (General English Program) — Level 11B',
       date: 'September 2025',
     ),
     EducationEntry(
@@ -75,7 +75,7 @@ class CvData {
         'Conducted functional, usability, data validation, and regression testing',
         'Tested user roles, permissions, student management, and mobile app features',
       ],
-      tools: 'Tools: TestRail, Figma, Google Sheets, Chrome DevTools',
+      tools: 'Tools: TestFlight, Figma, Google Sheets, Chrome DevTools',
     ),
   ];
 
@@ -119,12 +119,12 @@ class CvData {
   ];
 
   static const ReferenceEntry reference = ReferenceEntry(
-    name: 'Dr. SRENG Sokhenda',
+    name: 'Dr. SRENG Sokchenda',
     role: 'ITC / Head of Dept. GTR',
     phoneDisplay: '+855 12 407 910',
     phoneUri: 'tel:+85512407910',
-    emailDisplay: 'sokhenda@itc.edu.kh',
-    emailUri: 'mailto:sokhenda@itc.edu.kh',
+    emailDisplay: 'sokchenda@itc.edu.kh',
+    emailUri: 'mailto:sokchenda@itc.edu.kh',
   );
 }
 
